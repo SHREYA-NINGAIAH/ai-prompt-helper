@@ -145,3 +145,4 @@ MIT License — free to use, modify, and distribute.
   Built with ❤️ for the hackathon community. If this helped you, ⭐ the repo!
 </div>
 # ai-prmpt-helper
+# ai-prompt-helper
